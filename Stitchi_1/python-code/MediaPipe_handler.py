@@ -329,7 +329,9 @@ class PoseDetector():
             return none
         # if only one hand is visivle in screen return this one
         if v15 < S.visibility_threshold or v16 < S.visibility_threshold:
-            if  v15 > v16:
+            if v15 < S.visibility_threshold and v16 < S.visibility_threshold: # new, delite this if branch to inshore to find minimal one hand, also if covert
+                return none
+            elif  v15 > v16:
                 return left
             else:
                 return right

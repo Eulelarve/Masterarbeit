@@ -85,7 +85,7 @@ gui_tile_max_size = 100
 gui_hight = 1/4 # of the frame hight
 controll_trigger_text_time = 1.0 # in secunds, how long the text feedbeck will be showen in the screen after triggering an controll grsture or key, 0.0 means no text feedback
 instrument_start_volume = 0.5 # sound volume is between 0 and 1
-no_mouse_control = False
+no_mouse_control = True
 
 
 # live infos 

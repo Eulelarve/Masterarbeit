@@ -556,7 +556,6 @@ def main(fps_cap=S.fps, show_fps=True,source=0,
         # draw hand status
         x = 10
         if not paused and process and show_processing:
-                
             no_hand_status = {'text':"no hand ", 'color':white}
             open_status = {'text':"open ", 'color':blue}
             close_status = {'text':"closed ", 'color':red}

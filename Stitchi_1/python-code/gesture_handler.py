@@ -402,7 +402,7 @@ class GestureDetector():
         return False 
 
     def hand_open_close_static(self,hand_id, frame, thr_open=S.hand_open_thrashold , thr_closed=S.hand_close_thrashold, buffer_size=S.hand_status_buffer_size, draw=False): 
-        key = str(thr_open)+str(thr_closed)
+        key = str(thr_open)+str(thr_closed)+str(hand_id)
         self.no_hand_counter[hand_id] = 0
 
         # create buffer
@@ -425,7 +425,6 @@ class GestureDetector():
         new_status = self.status_smoother[key].atleast(S.hand_status_buffer_atleast)
         if new_status is not None:
             self.hand_status[hand_id] = new_status
-
         return self.hand_status[hand_id]
         
     def find_hand_aperture(self,hand_id, aperture_range_len = [0.7, 1.7], aperture_range_width = [1.0, 1.7])->tuple[float,tuple]:
